@@ -1,0 +1,15 @@
+# Dataset e imágenes descargadas
+simpsons_dataset/
+kaggle_simpson_testset/
+*.zip
+*.tar.gz
+
+# Modelos entrenados
+*.keras
+*.h5
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.DS_Store
